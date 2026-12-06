@@ -1,4 +1,4 @@
-Pong game
+Pong game.
 My first game made with Python and Pygame.
 Features:
 - two-player gameplay

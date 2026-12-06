@@ -1,6 +1,6 @@
-#Pong game.
+# Pong game.
 My first game made with Python and Pygame.
-##Features:
+## Features:
 - two-player gameplay
 - Paddle and wall collisions
 - Ball bounce physics
@@ -8,16 +8,16 @@ My first game made with Python and Pygame.
 - Winner announcements
 - Restart system
 
-##Controls:
+## Controls:
 - Player 1: W and S
 - Player 2: Up and Down arrows
 
-##Requirements:
+## Requirements:
 - Python and pygame
 
-##How to run: 
+## How to run: 
 Install pygame with: 
 pip install pygame
 
-##Run game with: 
+## Run game with: 
 python pygame_game.py
